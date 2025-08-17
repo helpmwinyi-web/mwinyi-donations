@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Mwinyi Jaffar Beat Thyroid Cancer</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background: #f9f9f9;
+            color: #333;
+        }
+        .header {
+            background: #E21836;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            position: relative;
+        }
+        .language-toggle {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+        .language-btn {
+            background: white;
+            color: #E21836;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .story, .donation-box, .updates {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        h1, h2, h3 {
+            color: #E21836;
+        }
+        .ussd-steps, .mpesa-steps {
+            background: #f0f0f0;
+            padding: 15px;
+            border-left: 4px solid #E21836;
+            margin: 20px 0;
+        }
+        .mpesa-steps {
+            border-left-color: #00B300;
+        }
+        .ussd-steps ol, .mpesa-steps ol {
+            padding-left: 20px;
+        }
+        .btn {
+            display: inline-block;
+            background: #E21836;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        .btn-mpesa {
+            background: #00B300;
+        }
+        .btn:hover {
+            opacity: 0.9;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+            margin-top: 20px;
+        }
+        .highlight {
+            color: #E21836;
+            font-weight: bold;
+        }
+        .highlight-mpesa {
+            color: #00B300;
+            font-weight: bold;
+        }
+        .quote {
+            font-style: italic;
+            background: #fff4f4;
+            padding: 10px;
+            border-left: 3px solid #E21836;
+        }
+        .progress-bar {
+            width: 100%;
+            background: #e0e0e0;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .progress {
+            height: 20px;
+            background: #E21836;
+            border-radius: 5px;
+            width: 2.5%;
+            text-align: center;
+            color: white;
+            font-size: 12px;
+            line-height: 20px;
+        }
+        .payment-options {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .tab {
+            padding: 10px 20px;
+            background: #ddd;
+            cursor: pointer;
+            border-radius: 5px 5px 0 0;
+        }
+        .tab.active {
+            background: #E21836;
+            color: white;
+        }
+        .tab-mpesa.active {
+            background: #00B300;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .donation-counter {
+            font-size: 24px;
+            font-weight: bold;
+            color: #E21836;
+            text-align: center;
+            margin: 20px 0;
+        }
+        .swahili {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="language-toggle">
+            <button class="language-btn" onclick="toggleLanguage()">SWITCH TO SWAHILI</button>
+        </div>
+        <h1 class="english">Help Mwinyi Jaffar Beat Thyroid Cancer</h1>
+        <h1 class="swahili">Msaada Wa Mwinyi Jaffar Kupambana Na Kansa Ya Tezi</h1>
+        <p class="english">20 years old | 2 Surgeries Since 2024 | Target: <span class="highlight">KES 400,000</span></p>
+        <p class="swahili">Miaka 20 | Upasuaji 2 Tangu 2024 | Lengo: <span class="highlight">KES 400,000</span></p>
+    </div>
+
+    <div class="container">
+        <div class="story">
+            <h2 class="english">Mwinyi's Story</h2>
+            <h2 class="swahili">Hadithi Ya Mwinyi</h2>
+            
+            <p class="english">Mwinyi Jaffar, a brave 20-year-old from Kenya, was diagnosed with <span class="highlight">aggressive thyroid cancer</span> in early 2024. He has undergone <span class="highlight">two major surgeries</span>, but the medical bills are overwhelming his family.</p>
+            <p class="swahili">Mwinyi Jaffar, kijana hodari wa miaka 20 kutoka Kenya, aligundulika na <span class="highlight">kansa kali ya tezi</span> mwanzoni mwa 2024. Amefanyiwa <span class="highlight">upasuaji mkubwa mara mbili</span>, lakini bili za matibabu zimezidi uwezo wa familia yake.</p>
+            
+            <div class="quote">
+                <p class="english">"I believe I can beat this with your help. Every shilling brings me closer to recovery."<br>— Mwinyi</p>
+                <p class="swahili">"Ninaamini naweza kushinda hii kwa msaada wenu. Kila shilingi inaniletea karibu na uponaji."<br>— Mwinyi</p>
+            </div>
+            
+            <p class="english">We need to raise <span class="highlight">KES 400,000</span> for his ongoing treatment, medications, and check-ups.</p>
+            <p class="swahili">Tunahitaji kukusanya <span class="highlight">KES 400,000</span> kwa matibabu yake, dawa, na uchunguzi wa mara kwa mara.</p>
+        </div>
+
+        <div class="donation-box">
+            <h2 class="english">Donation Options</h2>
+            <h2 class="swahili">Njia Za Kuchangia</h2>
+            
+            <div class="payment-options">
+                <div class="tab active" onclick="showTab('airtel')">
+                    <span class="english">Airtel Money</span>
+                    <span class="swahili">Airtel Money</span>
+                </div>
+                <div class="tab tab-mpesa" onclick="showTab('mpesa')">
+                    <span class="english">M-Pesa</span>
+                    <span class="swahili">M-Pesa</span>
+                </div>
+            </div>
+            
+            <div id="airtel-tab" class="tab-content active">
+                <h3 class="english">Donate via Airtel Money (USSD: 222)</h3>
+                <h3 class="swahili">Changia Kupitia Airtel Money (USSD: 222)</h3>
+                
+                <p class="english">Send money directly to Mwinyi's Airtel Money account:</p>
+                <p class="swahili">Tuma pesa moja kwa moja kwa akaunti ya Airtel Money ya Mwinyi:</p>
+                
+                <div class="ussd-steps">
+                    <ol class="english">
+                        <li>Dial <strong>*222#</strong> on your Airtel line</li>
+                        <li>Select <strong>"Send Money"</strong></li>
+                        <li>Enter Number: <strong class="highlight">254788324608</strong></li>
+                        <li>Enter <strong>Amount</strong> (e.g., 500 KES)</li>
+                        <li>Use <strong>"MWINYI"</strong> as reference</li>
+                        <li>Confirm with your PIN</li>
+                    </ol>
+                    <ol class="swahili">
+                        <li>Piga <strong>*222#</strong> kwenye simu yako ya Airtel</li>
+                        <li>Chagua <strong>"Tuma Pesa"</strong></li>
+                        <li>Weka Nambari: <strong class="highlight">254788324608</strong></li>
+                        <li>Weka <strong>Kiasi</strong> (mfano: 500 KES)</li>
+                        <li>Weka <strong>"MWINYI"</strong> kama kumbukumbu</li>
+                        <li>Thibitisha kwa PIN yako</li>
+                    </ol>
+                </div>
+                
+                <a href="tel:*222%23" class="btn">
+                    <span class="english">Click to Dial *222# Now</span>
+                    <span class="swahili">Bonyeza Kupiga *222# Sasa</span>
+                </a>
+            </div>
+            
+            <div id="mpesa-tab" class="tab-content">
+                <h3 class="english">Donate via M-Pesa to Airtel Money</h3>
+                <h3 class="swahili">Changia Kupitia M-Pesa Kwenda Airtel Money</h3>
+                
+                <p class="english">If you use M-Pesa, you can still send money to Mwinyi's Airtel account:</p>
+                <p class="swahili">Kama unatumia M-Pesa, bado unaweza kutuma pesa kwa akaunti ya Airtel ya Mwinyi:</p>
+                
+                <div class="mpesa-steps">
+                    <ol class="english">
+                        <li>Dial <strong>*334#</strong> on your Safaricom line</li>
+                        <li>Select <strong>"Send to Other Networks"</strong></li>
+                        <li>Choose <strong>"Airtel"</strong></li>
+                        <li>Enter Airtel Number: <strong class="highlight">254788324608</strong></li>
+                        <li>Enter <strong>Amount</strong> (e.g., 500 KES)</li>
+                        <li>Use <strong>"MWINYI"</strong> as reference</li>
+                        <li>Confirm with your M-Pesa PIN</li>
+                    </ol>
+                    <ol class="swahili">
+                        <li>Piga <strong>*334#</strong> kwenye simu yako ya Safaricom</li>
+                        <li>Chagua <strong>"Tuma Kwa Mtandao Mwingine"</strong></li>
+                        <li>Chagua <strong>"Airtel"</strong></li>
+                        <li>Weka Nambari ya Airtel: <strong class="highlight">254788324608</strong></li>
+                        <li>Weka <strong>Kiasi</strong> (mfano: 500 KES)</li>
+                        <li>Weka <strong>"MWINYI"</strong> kama kumbukumbu</li>
+                        <li>Thibitisha kwa PIN yako ya M-Pesa</li>
+                    </ol>
+                    <p class="english"><em>Note: Small transfer fee may apply (typically 5-10 KES)</em></p>
+                    <p class="swahili"><em>Kumbuka: Ada ndogo ya uhamisho inaweza kutozwa (kawaida 5-10 KES)</em></p>
+                </div>
+                
+                <a href="tel:*334%23" class="btn btn-mpesa">
+                    <span class="english">Click to Dial *334# Now</span>
+                    <span class="swahili">Bonyeza Kupiga *334# Sasa</span>
+                </a>
+            </div>
+            
+            <p style="margin-top: 20px;" class="english"><strong>After donating:</strong> WhatsApp confirmation to <a href="https://wa.me/254788324608">254788324608</a> or email <a href="mailto:helpmwinyi@gmail.com">helpmwinyi@gmail.com</a>.</p>
+            <p style="margin-top: 20px;" class="swahili"><strong>Baada ya kuchangia:</strong> Tumia WhatsApp kuthibitisha kwa <a href="https://wa.me/254788324608">254788324608</a> au barua pepe <a href="mailto:helpmwinyi@gmail.com">helpmwinyi@gmail.com</a>.</p>
+        </div>
+
+        <div class="updates">
+            <h2 class="english">Fundraising Progress</h2>
+            <h2 class="swahili">Maendeleo Ya Uwakilishi</h2>
+            
+            <p class="english">Goal: <strong>KES 400,000</strong> (for chemotherapy & scans)</p>
+            <p class="swahili">Lengo: <strong>KES 400,000</strong> (kwa kemotherapia na uchunguzi)</p>
+            
+            <div class="progress-bar">
+                <div class="progress">2.5%</div>
+            </div>
+            
+            <!-- Live Donation Counter -->
+            <div class="donation-counter">
+                <span class="english">RAISED: KES <span id="donation-amount">10,000</span></span>
+                <span class="swahili">IMETAFUNWA: KES <span id="donation-amount-sw">10,000</span></span>
+            </div>
+            
+            <p class="english"><strong>Last updated: August 15, 2024</strong></p>
+            <p class="swahili"><strong>Imesasishwa mwisho: Agosti 15, 2024</strong></p>
+        </div>
+
+        <div class="donation-box" id="contact">
+            <h2 class="english">Contact & Support</h2>
+            <h2 class="swahili">Mawasiliano Na Msaada</h2>
+            
+            <p class="english">For direct bank donations or questions:</p>
+            <p class="swahili">Kwa michango ya moja kwa moja kwa benki au maswali:</p>
+            
+            <p>📞 <span class="english">Call/WhatsApp:</span><span class="swahili">Simu/WhatsApp:</span> <a href="tel:+254788324608">254788324608</a></p>
+            <p>📧 <span class="english">Email:</span><span class="swahili">Barua pepe:</span> <a href="mailto:helpmwinyi@gmail.com">helpmwinyi@gmail.com</a></p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p class="english">Please share this page. Together, we can help Mwinyi win this fight! ❤️</p>
+        <p class="swahili">Tafadhali shiriki ukurasa huu. Pamoja, tunaweza kumsaidia Mwinyi ashinde vita hii! ❤️</p>
+    </div>
+
+    <script>
+        // Language Toggle
+        function toggleLanguage() {
+            const englishElements = document.querySelectorAll('.english');
+            const swahiliElements = document.querySelectorAll('.swahili');
+            const btn = document.querySelector('.language-btn');
+            
+            englishElements.forEach(el => el.style.display = el.style.display === 'none' ? 'block' : 'none');
+            swahiliElements.forEach(el => el.style.display = el.style.display === 'block' ? 'none' : 'block');
+            
+            btn.textContent = btn.textContent === 'SWITCH TO SWAHILI' ? 'RUDI KWA KIINGEREZA' : 'SWITCH TO SWAHILI';
+        }
+
+        // Payment Tabs
+        function showTab(tabName) {
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            document.querySelectorAll('.tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            document.getElementById(tabName + '-tab').classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+
+        // Live Donation Counter (Example - Replace with real API)
+        function updateDonationCounter() {
+            // Simulated data - replace with actual API call
+            const currentAmount = 10000; // This should come from your database
+            
+            document.getElementById('donation-amount').textContent = currentAmount.toLocaleString();
+            document.getElementById('donation-amount-sw').textContent = currentAmount.toLocaleString();
+            
+            // Update progress bar
+            const percentage = (currentAmount / 400000) * 100;
+            document.querySelector('.progress').style.width = percentage + '%';
+            document.querySelector('.progress').textContent = percentage.toFixed(1) + '%';
+        }
+
+        // Update counter every 60 seconds
+        setInterval(updateDonationCounter, 60000);
+        updateDonationCounter(); // Initial call
+    </script>
+</body>
+</html>
